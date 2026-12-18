@@ -37,10 +37,10 @@ bStats = "3.2.1" # https://github.com/Bastian/bStats
 
 ## Gradle Plugins
 fix-javadoc = "1.19" # https://github.com/mfnalex/gradle-fix-javadoc-plugin
-minotaur = "2.9.0" # https://github.com/modrinth/minotaur
-feather = "0.8.2" # https://github.com/ryderbelserion/Feather
+minotaur = "2.10.0" # https://github.com/modrinth/minotaur
+feather = "0.11.0" # https://github.com/ryderbelserion/Feather
 hangar = "0.1.4" # https://github.com/HangarMC/hangar-publish-plugin
-shadow = "9.6.0" # https://github.com/GradleUp/shadow
+shadow = "9.6.1" # https://github.com/GradleUp/shadow
 
 [plugins]
 # https://github.com/mfnalex/gradle-fix-javadoc-plugin
